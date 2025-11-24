@@ -1,0 +1,17 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  // HAPUS BARIS URL DISINI. JANGAN SISAKAN APAPUN.
+}
+
+model Mahasiswa {
+  id      Int    @id @default(autoincrement())
+  nama    String
+  jurusan String
+}
